@@ -1,24 +1,6 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
-    {
-      "name": "Przeciskacz - Piękny Yeti",
-      "types": [
-        "gravel"
-      ],
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "place": "Nędza",
-      "region": "śląskie",
-      "dist": null,
-      "tags": [
-        "ultra"
-      ],
-      "url": "https://www.przeciskacz.pl/",
-      "src": [
-        "gravelradar.cc"
-      ]
-    },
     {
       "name": "Ultra Race Podlasie",
       "types": [
@@ -35,6 +17,24 @@
       "url": "https://ultraraceseries.pl/ultra-race-podlasie/",
       "src": [
         "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Zimowy Szwung",
+      "types": [
+        "gravel"
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "place": "Kórnik",
+      "region": "wielkopolskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://kbrkornik.com/zimowy-szwung-vi-edycja-2026/",
+      "src": [
         "kalendarzrowerowy.pl"
       ]
     },
@@ -719,6 +719,24 @@
       ]
     },
     {
+      "name": "Race Around Poland",
+      "types": [
+        "road"
+      ],
+      "start": "2027-06-26",
+      "end": "2027-07-08",
+      "place": "Warszawa",
+      "region": "mazowieckie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://racearoundpoland.pl/pl",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Robinsonada Dolnośląska",
       "types": [
         "gravel"
@@ -1103,7 +1121,8 @@
       ],
       "url": "https://www.bikeowewyprawy.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
