@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "events": [
     {
       "name": "Ultra Race Podlasie",
@@ -54,6 +54,24 @@
       "url": "https://watahaultrarace.pl/",
       "src": [
         "gravelradar.cc"
+      ]
+    },
+    {
+      "name": "Wataha Ultra Race Zima",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "place": "Skarżysko-Kamienna",
+      "region": "świętokrzyskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://watahaultrarace.pl/pakiet-startowy1",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
