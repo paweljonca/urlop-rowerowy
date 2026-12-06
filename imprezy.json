@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
-    {
-      "name": "Ultra Race Podlasie",
-      "types": [
-        "gravel"
-      ],
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "place": "Mielnik",
-      "region": "podlaskie",
-      "dist": "80 / 130 km",
-      "tags": [
-
-      ],
-      "url": "https://ultraraceseries.pl/ultra-race-podlasie/",
-      "src": [
-        "gravelradar.cc",
-        "kalendarzrowerowy.pl"
-      ]
-    },
     {
       "name": "Zimowy Szwung",
       "types": [
