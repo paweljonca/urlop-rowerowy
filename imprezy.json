@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "events": [
-    {
-      "name": "Zimowy Szwung",
-      "types": [
-        "gravel"
-      ],
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "place": "Kórnik",
-      "region": "wielkopolskie",
-      "dist": null,
-      "tags": [
-
-      ],
-      "url": "https://kbrkornik.com/zimowy-szwung-vi-edycja-2026/",
-      "src": [
-        "kalendarzrowerowy.pl"
-      ]
-    },
     {
       "name": "Wataha Ultra Race - Zima 2027",
       "types": [
