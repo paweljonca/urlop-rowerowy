@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "name": "Wataha Ultra Race - Zima 2027",
@@ -1157,6 +1157,24 @@
         "etapówka"
       ],
       "url": "https://rezagravel.cc/",
+      "src": [
+        "gravelradar.cc"
+      ]
+    },
+    {
+      "name": "GraveLove Bory 2027 – 3. edycja",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-09-11",
+      "end": "2027-09-11",
+      "place": "Lipno",
+      "region": "opolskie",
+      "dist": "60 / 120 km",
+      "tags": [
+
+      ],
+      "url": "https://graveloveopole.pl/",
       "src": [
         "gravelradar.cc"
       ]
