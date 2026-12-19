@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "name": "Wataha Ultra Race - Zima 2027",
@@ -52,7 +52,8 @@
       ],
       "url": "https://robajk.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -74,6 +75,24 @@
       ]
     },
     {
+      "name": "Dolina Noteci",
+      "types": [
+        "road"
+      ],
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "place": "Wyrzysk",
+      "region": "wielkopolskie",
+      "dist": "300 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/220",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Kontra Bolimowska",
       "types": [
         "gravel"
@@ -88,7 +107,8 @@
       ],
       "url": "https://ultravelo.pl/kontra",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -110,6 +130,24 @@
       ]
     },
     {
+      "name": "Pyra Trail",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "place": "Prusinowo",
+      "region": "wielkopolskie",
+      "dist": "300 km, 150 km",
+      "tags": [
+
+      ],
+      "url": "https://pyra-trail.pl/pyra-trail-2027-viii-edycja/",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "GLPK Gravel 2027",
       "types": [
         "gravel"
@@ -125,6 +163,24 @@
       "url": "https://glpkgravel.pl/",
       "src": [
         "gravelradar.cc"
+      ]
+    },
+    {
+      "name": "Jabłonowska 200",
+      "types": [
+        "road"
+      ],
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "place": "Jabłonna",
+      "region": "mazowieckie",
+      "dist": "200 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/224",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -161,7 +217,8 @@
       ],
       "url": "https://www.orientgravel.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -197,7 +254,8 @@
       ],
       "url": "https://szutrypremium.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -216,6 +274,42 @@
       "url": "https://gravelowagonka.pl/",
       "src": [
         "gravelradar.cc"
+      ]
+    },
+    {
+      "name": "Czarne Serce",
+      "types": [
+        "mtb"
+      ],
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "place": "Sopot",
+      "region": "pomorskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://kolarstwoprzygodowe.pl/czarne-serce/",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Mosirowskie 50",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "place": "Mińsk Mazowiecki",
+      "region": "mazowieckie",
+      "dist": "50 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/239",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -270,7 +364,8 @@
       ],
       "url": "https://www.festiwalrowerowy.com/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -312,6 +407,24 @@
       ]
     },
     {
+      "name": "Ułan 600",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-05-07",
+      "end": "2027-05-09",
+      "place": "Grudziądz",
+      "region": "pomorskie",
+      "dist": "500 km, 260 km, 150 km, 110 km",
+      "tags": [
+
+      ],
+      "url": "https://ulan600.pl/",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Baltic Bike Challenge",
       "types": [
         "gravel"
@@ -326,7 +439,8 @@
       ],
       "url": "https://jadebbc.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -344,7 +458,26 @@
       ],
       "url": "https://www.orientgravel.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Po Liściu Kapusty",
+      "types": [
+        "road"
+      ],
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "place": "Charsznica",
+      "region": "małopolskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/219",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -367,6 +500,24 @@
       ]
     },
     {
+      "name": "Brevet \"Jeden Dzień Roztocza\"",
+      "types": [
+        "road"
+      ],
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "place": "Zwierzyniec",
+      "region": "lubelskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/208",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Gravel po łódzku 2027 - 7. edycja",
       "types": [
         "gravel"
@@ -381,7 +532,45 @@
       ],
       "url": "https://www.ultraprzygoda.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Warszawska Heca",
+      "types": [
+        "gravel",
+        "road"
+      ],
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "place": "Łazy k. Lesznowoli",
+      "region": "mazowieckie",
+      "dist": "240 km, 255 km, 270 km",
+      "tags": [
+
+      ],
+      "url": "https://warszawskaheca.pl/",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Brevet Na knedliky",
+      "types": [
+        "road"
+      ],
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "place": "Przygórze",
+      "region": "dolnośląskie",
+      "dist": "140 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/228",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -400,6 +589,24 @@
       "url": "https://hardygravel.cc/rajdy/",
       "src": [
         "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Na kofolę - Grevet sudecki",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "place": "Przygórze",
+      "region": "dolnośląskie",
+      "dist": "130 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/226",
+      "src": [
         "kalendarzrowerowy.pl"
       ]
     },
@@ -423,6 +630,24 @@
       ]
     },
     {
+      "name": "W Krainie Wilka",
+      "types": [
+        "road"
+      ],
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "place": "Wańkowa",
+      "region": "podkarpackie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/223",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Lakeland GRVL",
       "types": [
         "gravel"
@@ -442,6 +667,42 @@
       ]
     },
     {
+      "name": "Brevet Salonowe Obejście",
+      "types": [
+        "road"
+      ],
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "place": "Tarnów",
+      "region": "małopolskie",
+      "dist": "400 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/242",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Grevet Szutrowe Salony",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "place": "Wola Rzędzińska",
+      "region": "małopolskie",
+      "dist": "300 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/240",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Pomorska 500 2027",
       "types": [
         "gravel"
@@ -456,7 +717,8 @@
       ],
       "url": "https://kolarstwoprzygodowe.pl/produkt/pakiet-startowy-pomorska-500-2026/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -475,24 +737,6 @@
       "url": "https://ultraduchpuszczy.pl/",
       "src": [
         "gravelradar.cc"
-      ]
-    },
-    {
-      "name": "Ultra Lajkonik",
-      "types": [
-        "gravel"
-      ],
-      "start": "2027-05-27",
-      "end": "2027-06-03",
-      "place": "Bartkowa-Posadowa",
-      "region": "małopolskie",
-      "dist": "1000 km, 500 km, 250 km",
-      "tags": [
-
-      ],
-      "url": "https://ultralajkonik.pl",
-      "src": [
-        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -571,6 +815,42 @@
       ]
     },
     {
+      "name": "Brevet Jožin z Bažin",
+      "types": [
+        "road"
+      ],
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "place": "Gorzyczki",
+      "region": "dolnośląskie",
+      "dist": "200 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/213",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Gravelowe Derby Lubuskie",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-06-05",
+      "end": "2027-06-06",
+      "place": "Zielona Góra",
+      "region": "lubuskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://gravelowederbylubuskie.pl",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Polish Bike Tour Góry 400",
       "types": [
         "gravel",
@@ -588,6 +868,24 @@
       "url": "https://www.polishbiketour.pl/wydarzenia/gory-400-zywiec-05-06-2027",
       "src": [
         "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "TourdeGZM",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-06-11",
+      "end": "2027-06-13",
+      "place": "Kobiór",
+      "region": "śląskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://www.tourdegzm.pl/",
+      "src": [
         "kalendarzrowerowy.pl"
       ]
     },
@@ -610,9 +908,28 @@
       ]
     },
     {
+      "name": "II Brevet \"Świdnickiego Dzika\" 200",
+      "types": [
+        "road"
+      ],
+      "start": "2027-06-19",
+      "end": "2027-06-19",
+      "place": "Świdnica",
+      "region": "dolnośląskie",
+      "dist": "200 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/222",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Mazowiecki Gravel 2027",
       "types": [
-        "gravel"
+        "gravel",
+        "road"
       ],
       "start": "2027-06-19",
       "end": "2027-06-19",
@@ -624,7 +941,26 @@
       ],
       "url": "https://www.mazowieckigravel.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Poznańska Korba",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-06-19",
+      "end": "2027-06-19",
+      "place": "Kórnik",
+      "region": "wielkopolskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://poznanskakorba.pl/info/",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -696,7 +1032,8 @@
       ],
       "url": "https://pograniczagravel.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -737,6 +1074,24 @@
       ]
     },
     {
+      "name": "Czartoryski Brevet",
+      "types": [
+        "road"
+      ],
+      "start": "2027-07-03",
+      "end": "2027-07-03",
+      "place": "Puławy",
+      "region": "lubelskie",
+      "dist": "200 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/225",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Polish Bike Tour Wschód 1200",
       "types": [
         "gravel",
@@ -771,7 +1126,8 @@
       ],
       "url": "https://miastoaktywni.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -789,7 +1145,8 @@
       ],
       "url": "https://kolarstwoprzygodowe.pl/wisla-1200/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -807,7 +1164,8 @@
       ],
       "url": "https://kolarstwoprzygodowe.pl/wiselka-500/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -868,6 +1226,24 @@
       ]
     },
     {
+      "name": "Głupie pomysły",
+      "types": [
+        "road"
+      ],
+      "start": "2027-07-10",
+      "end": "2027-07-10",
+      "place": "Tarnów",
+      "region": "małopolskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/215",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Wataha Ultra Race - Koza 2027",
       "types": [
         "gravel"
@@ -882,7 +1258,8 @@
       ],
       "url": "https://watahaultrarace.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -919,7 +1296,8 @@
       ],
       "url": "https://robinsonada.com.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -955,7 +1333,26 @@
       ],
       "url": "https://www.festiwalrowerowy.com/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Orient Gravel - Kraina Żubra",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-07-24",
+      "end": "2027-07-24",
+      "place": "Narewka",
+      "region": "podlaskie",
+      "dist": "100 km, 200 km",
+      "tags": [
+
+      ],
+      "url": "https://orientgravel.pl/kalendarz-orient-gravel-2027/",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -973,7 +1370,8 @@
       ],
       "url": "https://ultraraceseries.pl/ultra-race-silesia/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -991,7 +1389,8 @@
       ],
       "url": "https://szutrypremium.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1066,7 +1465,8 @@
       ],
       "url": "https://robinsonada.com.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1084,7 +1484,8 @@
       ],
       "url": "https://www.orientgravel.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1140,7 +1541,8 @@
       ],
       "url": "https://robinsonada.com.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1158,7 +1560,8 @@
       ],
       "url": "https://rezagravel.cc/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1212,7 +1615,26 @@
       ],
       "url": "https://www.orientgravel.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Run and Bike Orlich Gniazd",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-09-11",
+      "end": "2027-09-12",
+      "place": "Częstochowa",
+      "region": "śląskie",
+      "dist": "190 km",
+      "tags": [
+
+      ],
+      "url": "https://orlegniazda.com/program/",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1234,6 +1656,42 @@
       ]
     },
     {
+      "name": "Dolina Noteci Gravel Adventure",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-09-18",
+      "end": "2027-09-18",
+      "place": "Łabiszyn",
+      "region": "kujawsko-pomorskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://dolinanotecigravel.pl/",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Brevetowe Zakończenie Sezonu 150",
+      "types": [
+        "road"
+      ],
+      "start": "2027-09-25",
+      "end": "2027-09-25",
+      "place": "Kozienice",
+      "region": "mazowieckie",
+      "dist": "150 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/217",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Jesienne Szutry Premium",
       "types": [
         "gravel"
@@ -1248,7 +1706,8 @@
       ],
       "url": "https://szutrypremium.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1266,7 +1725,8 @@
       ],
       "url": "https://robinsonada.com.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
       ]
     },
     {
@@ -1326,6 +1786,24 @@
       ]
     },
     {
+      "name": "Mała Sowa",
+      "types": [
+        "road"
+      ],
+      "start": "2027-10-16",
+      "end": "2027-10-16",
+      "place": "Ludwikowice Kłodzkie",
+      "region": "dolnośląskie",
+      "dist": null,
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/235",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
       "name": "Robinsonada Pomorska",
       "types": [
         "gravel"
@@ -1340,7 +1818,44 @@
       ],
       "url": "https://robinsonada.com.pl/",
       "src": [
-        "gravelradar.cc"
+        "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Sowie gravelowe",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-10-16",
+      "end": "2027-10-16",
+      "place": "Ludwikowice Kłodzkie",
+      "region": "dolnośląskie",
+      "dist": "100 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/236",
+      "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Wielka Sowa",
+      "types": [
+        "road"
+      ],
+      "start": "2027-10-16",
+      "end": "2027-10-16",
+      "place": "Ludwikowice Kłodzkie",
+      "region": "dolnośląskie",
+      "dist": "200 km",
+      "tags": [
+
+      ],
+      "url": "https://brevety.pl/brevet/234",
+      "src": [
+        "kalendarzrowerowy.pl"
       ]
     },
     {
