@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
     {
       "name": "Wataha Ultra Race - Zima 2027",
@@ -1429,6 +1429,24 @@
       "url": "https://www.polishbiketour.pl/wydarzenia/baltyk-600-gdansk-szczecin-31-07-2027",
       "src": [
         "gravelradar.cc",
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Carpatia Divide",
+      "types": [
+        "mtb"
+      ],
+      "start": "2027-08-07",
+      "end": "2027-08-14",
+      "place": "Istebna",
+      "region": "śląskie",
+      "dist": "600 km",
+      "tags": [
+
+      ],
+      "url": "https://kolarstwoprzygodowe.pl/carpatia-divide-2/",
+      "src": [
         "kalendarzrowerowy.pl"
       ]
     },
