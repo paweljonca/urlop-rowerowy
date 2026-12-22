@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
     {
       "name": "Wataha Ultra Race - Zima 2027",
@@ -291,6 +291,25 @@
       ],
       "url": "https://kolarstwoprzygodowe.pl/czarne-serce/",
       "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Lewińskie Szutry 2027 – 4. edycja",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "place": "Lewin Brzeski",
+      "region": "opolskie",
+      "dist": "80 / 140 / 200 km",
+      "tags": [
+
+      ],
+      "url": "https://www.krecimydlazabawy.pl/",
+      "src": [
+        "gravelradar.cc",
         "kalendarzrowerowy.pl"
       ]
     },
