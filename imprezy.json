@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "name": "Wataha Ultra Race - Zima 2027",
@@ -519,6 +519,24 @@
       ]
     },
     {
+      "name": "Ultra Lajkonik 2027",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-05-13",
+      "end": "2027-05-20",
+      "place": "Bartkowa-Posadowa",
+      "region": "małopolskie",
+      "dist": "250 / 500 / 1000 km",
+      "tags": [
+        "ultra"
+      ],
+      "url": "https://ultralajkonik.pl/",
+      "src": [
+        "gravelradar.cc"
+      ]
+    },
+    {
       "name": "Brevet \"Jeden Dzień Roztocza\"",
       "types": [
         "road"
@@ -905,6 +923,25 @@
       ],
       "url": "https://www.tourdegzm.pl/",
       "src": [
+        "kalendarzrowerowy.pl"
+      ]
+    },
+    {
+      "name": "Orient Gravel Puńsk „W Krainie Jaćwingów” 2027",
+      "types": [
+        "gravel"
+      ],
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "place": "Puńsk",
+      "region": "podlaskie",
+      "dist": "100 / 200 km",
+      "tags": [
+
+      ],
+      "url": "https://orientgravel.pl/",
+      "src": [
+        "gravelradar.cc",
         "kalendarzrowerowy.pl"
       ]
     },
@@ -1357,7 +1394,7 @@
       ]
     },
     {
-      "name": "Orient Gravel - Kraina Żubra",
+      "name": "Orient Gravel Narewka „Kraina Żubra” 2027",
       "types": [
         "gravel"
       ],
@@ -1365,12 +1402,13 @@
       "end": "2027-07-24",
       "place": "Narewka",
       "region": "podlaskie",
-      "dist": "100 km, 200 km",
+      "dist": "100 / 200 km",
       "tags": [
 
       ],
-      "url": "https://orientgravel.pl/kalendarz-orient-gravel-2027/",
+      "url": "https://orientgravel.pl/",
       "src": [
+        "gravelradar.cc",
         "kalendarzrowerowy.pl"
       ]
     },
